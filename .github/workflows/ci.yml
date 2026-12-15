@@ -1,5 +1,3 @@
-permissions:
-  contents: write
 name: Python单元测试
 
 on:
